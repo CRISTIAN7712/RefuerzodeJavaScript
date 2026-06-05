@@ -1,0 +1,204 @@
+:root {
+    --primary-color: #4CAF50;
+    --bg-color: #f4f4f9;
+    --text-color: #333;
+    --card-bg: #fff;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+body.dark-mode {
+    --bg-color: #222;
+    --text-color: #f4f4f9;
+    --card-bg: #333;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+/* --- ESTILOS PARA PÁGINAS DE EJERCICIOS --- */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+input[type="text"], input[type="number"], input[type="password"] {
+    padding: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    padding: 10px;
+    background: #eee;
+    margin: 5px 0;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+body.dark-mode li {
+    background: #444;
+}
+
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* --- ESTILOS PARA INDEX (CARDS) --- */
+.main-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #4CAF50, #2196F3);
+    color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.hero h1 {
+    margin: 0 0 10px 0;
+    font-size: 2.5rem;
+    color: white;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin: 0;
+    opacity: 0.9;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: var(--card-bg);
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.card-header {
+    background: #f8f9fa;
+    padding: 15px 20px;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+body.dark-mode .card-header {
+    background: #2a2a2a;
+    border-bottom-color: #444;
+}
+
+.card-number {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.card-title {
+    font-size: 1.25rem;
+    margin: 20px 20px 10px 20px;
+    color: var(--text-color);
+}
+
+.card-topics {
+    font-size: 0.9rem;
+    color: #666;
+    margin: 0 20px 20px 20px;
+    flex-grow: 1;
+}
+
+body.dark-mode .card-topics {
+    color: #aaa;
+}
+
+.card-footer {
+    padding: 15px 20px;
+    background: #f8f9fa;
+    border-top: 1px solid rgba(0,0,0,0.05);
+}
+
+body.dark-mode .card-footer {
+    background: #2a2a2a;
+    border-top-color: #444;
+}
+
+.btn-card {
+    display: block;
+    text-align: center;
+    background-color: var(--primary-color);
+    color: white !important;
+    padding: 10px 15px;
+    border-radius: 6px;
+    text-decoration: none !important;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-card:hover {
+    background-color: #45a049;
+    text-decoration: none !important;
+}

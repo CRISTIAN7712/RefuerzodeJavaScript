@@ -1,0 +1,3 @@
+.valid { border-color: green !important; }
+.invalid { border-color: red !important; }
+.msg { font-size: 14px; margin-top: 5px; }

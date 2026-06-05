@@ -1,0 +1,7 @@
+.search-container { position: relative; width: 100%; max-width: 400px; margin: 0 auto; }
+.suggestions { position: absolute; top: 100%; left: 0; right: 0; background: white; border: 1px solid #ccc; border-radius: 0 0 5px 5px; max-height: 200px; overflow-y: auto; z-index: 1000; display: none; }
+.suggestions li { padding: 10px; cursor: pointer; background: white; color: #333; }
+.suggestions li:hover { background: #f0f0f0; }
+body.dark-mode .suggestions { background: #333; border-color: #555; }
+body.dark-mode .suggestions li { background: #333; color: #f4f4f9; }
+body.dark-mode .suggestions li:hover { background: #444; }
